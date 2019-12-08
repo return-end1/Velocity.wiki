@@ -24,6 +24,16 @@ CoreVeloicty:GetSetting(str)
 ```
 Arguments:
 * `string` : **str** - string name of the Setting
+
 Returns:
 * `any` : The value of the Setting
 ___
+```
+CoreVeloicty:Init(doHandle)
+```
+Arguments:
+* `boolean` : *doHandle* - If the module should handle most events such as PlayerAdded and CharacterAdded; some InbuiltEvents are enabled due to this.
+
+
+Returns:
+* `table` : The MainVelocity table, different on either the server or client.
