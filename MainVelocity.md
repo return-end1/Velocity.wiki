@@ -18,3 +18,12 @@ Arguments:
 Returns:
 * `nil` : Nothing
 ___
+```
+MainVelocity:GetModule(id)
+```
+Arguments:
+* `string` / `number` : **id** - The module to require,  if it is a string then it'll search for that - if then it finds it to be a NumberValue/IntValue then it'll require it's value otherwise if it's a ModuleScript then it'll require that. Lastly, if it's a number then it'll just require that.
+
+Returns:
+* `any` : What the module returns.
+___
