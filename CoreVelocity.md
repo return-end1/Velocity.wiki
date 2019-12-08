@@ -32,7 +32,7 @@ ___
 CoreVeloicty:Init(doHandle)
 ```
 Arguments:
-* `boolean` : *doHandle* - If the module should handle most events such as PlayerAdded and CharacterAdded; some InbuiltEvents are enabled due to this.
+* `boolean` : **doHandle** - If the module should handle most events such as PlayerAdded and CharacterAdded; some InbuiltEvents are enabled due to this.
 
 
 Returns:
