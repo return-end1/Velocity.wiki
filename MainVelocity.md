@@ -22,8 +22,16 @@ ___
 MainVelocity:GetModule(id)
 ```
 Arguments:
-* `string` / `number` : **id** - The module to require,  if it is a string then it'll search for that - if then it finds it to be a NumberValue/IntValue then it'll require it's value otherwise if it's a ModuleScript then it'll require that. Lastly, if it's a number then it'll just require that.
+* `string` / `number` : **id** - The module to require,  if it is a string then it'll search for that inside ExtraModules - if then it finds it to be a NumberValue/IntValue then it'll require it's value otherwise if it's a ModuleScript then it'll require that. Lastly, if it's a number then it'll just require that.
 
 Returns:
 * `any` : What the module returns.
 ___
+```
+MainVelocity:AddModule(module)
+```
+Arguments:
+* `Instance` : **module** - Adds the given ModuleScript to the ExtraModules, it can also be a NumberValue/IntValue.
+
+Returns:
+* `nil` : Nothing
