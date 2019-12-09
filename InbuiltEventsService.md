@@ -14,8 +14,9 @@ InbuiltEventsService("EventName")
 ```
 They all function the same way, returning an `RBXScriptSignal` which you can `:Connect()` upon.
 ___
-These are all the events available/how to unlock them:
 
+These are all the events available/how to unlock them:
+___
 `playerAdded` 
 Parameters:
 * `Instance`(`Player`) - The player who joined.
