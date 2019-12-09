@@ -23,7 +23,7 @@ Parameters:
 Unlocked:
 
 When `:Init()`'ing the CoreVelocity, giving the `doHandle` argument as true unlocks this.
-
+___
 `characterAdded`
 Parameters:
 * `Instance`(`Player`) - The player who the character belongs to.
@@ -32,7 +32,7 @@ Parameters:
 Unlocked:
 
 When `:Init()`'ing the CoreVelocity, giving the `doHandle` argument as true unlocks this.
-
+___
 `kickedBannedPlayer`
 Parameters:
 * `Instance`(`Player`) - The player who was kicked because they were banned.
