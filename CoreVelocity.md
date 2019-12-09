@@ -41,3 +41,4 @@ Returns:
 Information:
 
 This function will create the required Instances and Settings for the module, if it's already dne this once it will not do it again.
+*(doHandle will not matter when Inited for the second time or any more times)*
