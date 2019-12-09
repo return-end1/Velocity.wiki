@@ -39,4 +39,5 @@ Returns:
 * `table` : The MainVelocity table, different on either the server or client.
 
 Information:
+
 This function will create the required Instances and Settings for the module, if it's already dne this once it will not do it again.
