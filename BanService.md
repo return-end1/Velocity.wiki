@@ -1,6 +1,8 @@
 
 BanService allows for easy banning of players.
+
 The setting, **BanDatastoreName**, decides what the Name of the DataStore should be.
+
 This service uses DataStore2 from the ExtraModules.
 ___
 ```
@@ -10,7 +12,7 @@ Arguments:
 * `Instance` : **player** - The player who to check the ban of
 
 Returns:
-* `boolean` - If they're banned or not
+* `boolean` : If they're banned or not
 ___
 ```
 BanService:BanPlayer(player, reason)
@@ -20,7 +22,7 @@ Arguments:
 * `string` : **reason** - The reason of their ban, if nothing is given then it is defaulted to the set value of the Setting **BanDefaultReason**
 
 Returns:
-* `nil` - Nothing
+* `nil` : Nothing
 ___
 ```
 BanService:Init(bool)
