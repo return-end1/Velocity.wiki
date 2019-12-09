@@ -1,5 +1,7 @@
 
 BanService allows for easy banning of players.
+The setting, **BanDatastoreName**, decides what the Name of the DataStore should be.
+This service uses DataStore2 from the ExtraModules.
 ___
 ```
 BanService:CheckBan(player)
@@ -20,3 +22,14 @@ Arguments:
 Returns:
 * `nil` - Nothing
 ___
+```
+BanService:Init(bool)
+```
+Arguments:
+* `boolean` : *bool* - Decides if the InbuiltEvent should be created, which then allows use for it via the **InbuiltEventsService**.
+
+Returns:
+* `RBXScriptSignal` : The connection of the PlayerAdded which can be `:Disconnect()`'d
+
+Information:
+Using this function activates the BanService to kick a player when they join if they're banned.
