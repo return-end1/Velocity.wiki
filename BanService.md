@@ -28,7 +28,7 @@ ___
 BanService:Init(bool)
 ```
 Arguments:
-* `boolean` : **bool** - Decides if the InbuiltEvent should be created, which then allows use for it via the **InbuiltEventsService**.
+* `boolean` : **bool** - Decides if the InbuiltEvent should be created, which then allows use for it via the **InbuiltEventsService**, the event name is `kickedBannedPlayer` with the parameter of who was kicked (`Instance` : **player**)
 
 Returns:
 * `RBXScriptSignal` : The connection of the PlayerAdded which can be `:Disconnect()`'d
