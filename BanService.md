@@ -34,4 +34,5 @@ Returns:
 * `RBXScriptSignal` : The connection of the PlayerAdded which can be `:Disconnect()`'d
 
 Information:
+
 Using this function activates the BanService to kick a player when they join if they're banned.
