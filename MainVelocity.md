@@ -13,7 +13,7 @@ ___
 MainVelocity:AddService(module)
 ```
 Arguments:
-* `Instance` : **module** - the module of what to add as a velocity service.
+* `Instance`(`ModuleScript`) : **module** - the module of what to add as a velocity service.
 
 Returns:
 * `nil` : Nothing
@@ -31,7 +31,7 @@ ___
 MainVelocity:AddModule(module)
 ```
 Arguments:
-* `Instance` : **module** - Adds the given ModuleScript to the ExtraModules, it can also be a NumberValue/IntValue.
+* `Instance`(`ModuleScript`/`NumberValue`/`IntValue`) : **module** - Adds the given ModuleScript to the ExtraModules, it can also be a NumberValue/IntValue.
 
 Returns:
 * `nil` : Nothing
