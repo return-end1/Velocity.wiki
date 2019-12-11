@@ -42,3 +42,12 @@ Parameters:
 Unlocked:
 
 When `:Init()`'ing the BanService, setting the `bool` argument to true unlocks this
+___
+`timedIncrement`
+Parameters:
+* `Instance`(`Player`) - The player whom the Leaderstats belong to
+* `Instance`(`ValueBase`) - The Stat which was incremented
+* `number` - The new value of the Stat
+
+Unlocked:
+After using `:TimedIncrement` of LeaderstatService, with the `bool` argument true
