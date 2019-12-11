@@ -5,4 +5,24 @@ It has two Settings;
 **LeaderstatsName** which decides the Name of the stats - defaultly "leaderstats".
 **LeaderstatContainerType** which decides what type of Instance the container should be - defaultly "Folder"
 ___
-Will document soon™
+```
+LeaderstatService:MakeStats(player)
+```
+Arguments:
+* `Instance`(`Player`) : **player** - The player to create the Leaderstats for.
+
+Returns:
+* `Instance`(`any`) - The new Leaderstats.
+___
+```
+LeaderstatService:CreateStat(player, class, value, name)
+```
+Arguments:
+* `Instance`(`player`) : **player** - The player who's Leaderstats you should add this new Stat to
+* `string` : **class** - ClassName of the new Stat, must be a ValueBase!
+* `any` : **value** - The value of the new Stat
+* `string` : **name** - The string name of this new Stat. 
+
+Returns:
+* `Instance`(`any`) - The new Stat
+___
