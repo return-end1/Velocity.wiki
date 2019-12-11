@@ -14,3 +14,21 @@ Returns:
 * `table` : The table given that now does extend from the table which it was given to extend from.
 * `string` : The ObjectType name
 ___
+```
+OOPService:GetObjectType(name)
+```
+Arguments:
+* `string` : **name** - The name of the ObjectType
+
+Returns:
+* `table` : The ObjectType
+___
+```
+OOPService:DestroyObjectType(name)
+```
+Arguments:
+* `string` : **name** - The name of the ObjectType
+
+Returns:
+* `nil` : Nothing
+___
