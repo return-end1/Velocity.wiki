@@ -31,7 +31,53 @@ LeaderstatService:GetStatValue(player, name)
 ```
 Arguments:
 * `Instance`(`Player`) : **player** - The player of who's Leaderstats to look in
-* `string` : **name** - The string name of the Stat
+* `string` : **name** - The string name of the Stat to get the value from
 
 Returns:
 * `any` : The value of the Stat
+___
+```
+LeaderstatService:DestroyStat(player, name)
+```
+Arguments:
+* `Instance`(`Player`) : **player** - The player of who's Leaderstats to look in
+* `string` : **name** - The string name of the Stat to destroy
+
+Returns:
+* `nil` : Nothing
+___
+```
+LeaderstatService:UpdateStat(player, name, value)
+```
+Arguments:
+* `Instance`(`Player`) : **player** - The player of who's Leaderstats to look in
+* `string` : **name** - The string name of the Stat to change the value of
+* `any` : **value** - The new value to set the Stat to
+
+Returns:
+* `any` : The new value of the Stat
+___
+```
+LeaderstatService:IncrementStat(player, name, increment)
+```
+Arguments:
+* `Instance`(`Player`) : **player** - The player of who's Leaderstats to look in
+* `string` : **name** - The string name of the Stat to increment the value of (must be a NumberValue/IntValue)
+* `number` : **increment** - The number to add to the Stat
+
+Returns:
+* `number` : The new value of the Stat
+___
+```
+LeaderstatService:TimedIncrement(player, name, increment, duration, bool, callback)
+```
+Arguments:
+* `Instance`(`Player`) : **player** - The player of who's Leaderstats to look in
+* `string` : **name** - The string name of the Stat to increment the value of (must be a NumberValue/IntValue)
+* `number` : **increment** - The number to add to the Stat
+* `number` : **duration** - The duration between the increments
+* `boolean` : **bool** - If true, then the `timedIncrement` InbuiltEvent will be fired *(see InbuiltEventsService)*
+* `function` : **callback** - The function to call as a callback when the Stat has been incremented, the parameter is the new value.
+
+Returns:
+* `nil` : Nothing
