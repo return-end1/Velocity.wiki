@@ -53,3 +53,21 @@ Arguments:
 Returns:
 * `table` : The object
 ___
+```
+OOPService:DestroyObject(name, objCode)
+```
+Arguments:
+* `string` : **name** - The name of the ObjectType
+* `string` : **objCode** - The object code of the object
+
+Returns:
+* `nil` : Nothing
+___
+```
+OOPService:DestroyAllObjects(name)
+```
+Arguments:
+* `string` : **name** - The name of the ObjectType
+
+Returns:
+* `nil` : Nothing
