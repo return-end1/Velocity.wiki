@@ -7,7 +7,7 @@ OOPService:CreateObjectType(tbl, name, extends)
 ```
 Arguments:
 * `table` : **tbl** - The table the object type should use.
-* `string` : **name** - The name of the object type, if none is given then the name is defaulted to `ObjectType_n`
+* `string` : **name** - The name of the object type, defaulted to `ObjectType_n` 
 * `table` : **extends** - What the table should extend/inherit from, this isn't required.
 
 Returns:
