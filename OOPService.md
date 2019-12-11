@@ -32,3 +32,24 @@ Arguments:
 Returns:
 * `nil` : Nothing
 ___
+```
+OOPService:CreateObject(name, objCode)
+```
+Arguments:
+* `string` : **name** - The name of the ObjectType
+* `string` : **objCode** - The object code of the object, defaults to `Object_n`
+
+Returns:
+* `table` : The newly created object
+* `string` : The object code used for referencing
+___
+```
+OOPService:GetObject(name, objCode)
+```
+Arguments:
+* `string` : **name** - The name of the ObjectType
+* `string` : **objCode** - The object code of the object
+
+Returns:
+* `table` : The object
+___
