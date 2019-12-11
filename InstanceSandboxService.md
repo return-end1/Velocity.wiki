@@ -23,3 +23,18 @@ Arguments:
 Returns:
 * `table` : The table inheriting from the instance
 ___
+```
+InstanceSandboxService:Destroy(name)
+```
+Arguments:
+* `string` : **name** - The reference name of the sandboxed instance
+
+Returns:
+* `nil` : Nothing
+___
+```
+InstanceSandboxService:Swap(instance, name)
+```
+Arguments:
+* `Instance`(`any`) : **instance** - The instance to swap to inheriting
+* `string` : The reference name of the sandboxed instance
