@@ -13,13 +13,16 @@ Arguments:
 
 Returns:
 * `boolean` : If they're banned or not
+* `string` : The reason of their ban
+* `number` : The Time in seconds of their ban
 ___
 ```
-BanService:BanPlayer(player, reason)
+BanService:BanPlayer(player, reason, banTime)
 ```
 Arguments:
 * `Instance`(`Player`) : **player** - The player to ban
 * `string` : **reason** - The reason of their ban, if nothing is given then it is defaulted to the set value of the Setting **BanDefaultReason**
+* `number` : **banTime** - The time, in seconds, of their ban
 
 Returns:
 * `nil` : Nothing
