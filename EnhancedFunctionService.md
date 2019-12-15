@@ -50,3 +50,13 @@ ___
     ErrorMessage = ""
 }
 ```
+___
+# EnhancedFunction functions:
+```
+:run()
+```
+Arguments:
+* `any` : The arguments to call the function with, Returned is set to what it returns
+
+Returns:
+* `table` : self
