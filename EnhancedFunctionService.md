@@ -60,3 +60,20 @@ Arguments:
 
 Returns:
 * `table` : self
+```
+:prun()
+```
+Arguments:
+* `any` : The arguments to pcall the function with, Returned is set to what it returns. DidSucceed will be if the function succeeds, ErrorMessage will be the error message if it doesn't succeed.
+
+Returns:
+* `table` : self
+```
+:get()
+```
+Arguments:
+* `nil` : Nothing
+
+Returns:
+* `any` : The unpacked Returned
+
