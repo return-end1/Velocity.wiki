@@ -22,7 +22,7 @@ BanService:BanPlayer(player, reason, banTime)
 Arguments:
 * `Instance`(`Player`) : **player** - The player to ban
 * `string` : **reason** - The reason of their ban, if nothing is given then it is defaulted to the set value of the Setting **BanDefaultReason**
-* `number` : **banTime** - The time, in seconds, of their ban; if a time ain't given then the ban will be perm
+* `number` : **banTime** - The time, in seconds, of their ban; if a time isn't given then it'll be permanent
 
 Returns:
 * `nil` : Nothing
