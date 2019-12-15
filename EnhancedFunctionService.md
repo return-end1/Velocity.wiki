@@ -1,8 +1,7 @@
 This Service creates functions to be simpler to work with and as always speed up development!
 
 There are no Settings.
-___
-# Service:
+Go to the bottom of the page to see the object of a EnhancedFunction
 ___
 ```
 EnhancedFunctionService:new(func, code)
@@ -13,3 +12,41 @@ Arguments:
 
 Returns:
 * `table` : The newly created EnhancedFunction
+___
+```
+EnhancedFunctionService:get(code)
+```
+Arguments:
+* `string` : **code** - The internal code of the function
+
+Returns:
+* `table` : The corresponding enhanced function
+___
+```
+EnhancedFunctionService:destroy(code)
+```
+Arguments:
+* `string` : **code** - The internal code of the function
+
+Returns:
+* `nil` : Nothing
+___
+```
+EnhancedFunctionService:destroyAll()
+```
+Arguments:
+* `nil` : Nothing
+
+Returns:
+* `nil` : Nothing
+___
+# EnhancedFunction object:
+```
+{
+    Function = nil,
+    Code = "",
+    Returned = {},
+    DidSucceed = false,
+    ErrorMessage = ""
+}
+```
