@@ -33,6 +33,15 @@ Returns:
 * `table` / `Instance`(`WeldConstraint`) : Returns the newly created WeldConstraint, will be an array of welds if part1 was an array of BaseParts
 ___
 ```
+UtilityService:GetPartsWeldedWith(instance)
+```
+Arguments:
+* `Instance`(`BasePart`) : **instance** - The part to find the parts welded with
+
+Returns:
+* `table` : The table of BaseParts it is welded with
+___
+```
 UtilityService:GetFullObjectMass(object)
 ```
 Arguments:
