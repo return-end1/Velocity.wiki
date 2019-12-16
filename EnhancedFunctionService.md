@@ -47,7 +47,8 @@ ___
     Code = "",
     Returned = {},
     DidSucceed = false,
-    ErrorMessage = ""
+    ErrorMessage = "",
+    RetryCount = 0
 }
 ```
 ___
@@ -64,7 +65,7 @@ Returns:
 :prun()
 ```
 Arguments:
-* `any` : The arguments to pcall the function with, Returned is set to what it returns. DidSucceed will be if the function succeeds, ErrorMessage will be the error message if it doesn't succeed.
+* `any` : The arguments to pcall the function with, Returned is set to what it returns. DidSucceed will be if the function succeeds, ErrorMessage will be the error message if it doesn't succeed & RetryCount will be incremented.
 
 Returns:
 * `table` : self
