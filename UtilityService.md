@@ -67,7 +67,7 @@ UtilityService:RandomVector(min, max, seed)
 Arguments:
 * `number` : **min** - The minimum boundary, defaults to 0
 * `number` : **max** - The maximum boundary, defaults to 1000
-* `number` : **seed** - The seed of the random numbers, defaults to 0
+* `number` : **seed** - The seed of the random numbers, defaults to tick()
 
 Returns:
 * `Vector3` : The newly created random Vector3
@@ -89,7 +89,7 @@ UtilityService:RandomColor(min, max, seed)
 Arguments:
 * `number` : **min** - The minimum boundary, defaults to 0
 * `number` : **max** - The maximum boundary, defaults to 255
-* `number` : **seed** - The seed of the random numbers, defaults to 0
+* `number` : **seed** - The seed of the random numbers, defaults to tick()
 
 Returns:
 * `Color3` : The newly created random Color3, constructed using the `Color3.fromRGB` constructor
