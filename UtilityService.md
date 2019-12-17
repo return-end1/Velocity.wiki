@@ -81,7 +81,7 @@ Arguments:
 * `number` : **max** - The maximum boundary
 
 Returns:
-* `Color3` : The new clamped Color3, constructed using the `Color3.fromRGB` constructor
+* `Color3` : The new clamped Color3, constructed using the `Color3.new` constructor (as the R,G,B properties of a Color3 are in that format)
 ___
 ```
 UtilityService:RandomColor(min, max, seed)
