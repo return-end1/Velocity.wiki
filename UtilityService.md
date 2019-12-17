@@ -51,6 +51,28 @@ Returns:
 * `number` : The full mass of the object given
 ___
 ```
+UtilityService:VectorClamp(vector, min, max)
+```
+Arguments:
+* `Vector3` : **vector** - The Vector3 to clamp
+* `number` : **min** - The minimum boundary
+* `number` : **max** - The maximum boundary
+
+Returns:
+* `Vector3` : The new clamped Vector
+___
+```
+UtilityService:ColorClamp(color, min, max)
+```
+Arguments:
+* `Color3` : **color** - The Color3 to clamp
+* `number` : **min** - The minimum boundary
+* `number` : **max** - The maximum boundary
+
+Returns:
+* `Color3` : The new clamped Color3, constructed using the `Color3.fromRGB` constructor
+___
+```
 UtilityService:GetServerType()
 ```
 Arguments:
