@@ -8,10 +8,15 @@ InputService:Bind(input, state, func, name)
 Arguments:
 * `EnumItem` / `table` : **input** - The Enum KeyCode or UserInputType to bind to, or an array of these Enumerations.
 * `string` : **state** - The type of state to Bind to, each state has a priority higher than others:
+
 Begin - 5
+
 Change - 4
+
 End - 3
+
 Cancel - 2
+
 None - 1
 * `function` : **func** - The function to bind.
 * `string` : **name** The name of the binding, defaults to Bind_n
