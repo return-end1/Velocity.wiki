@@ -23,3 +23,32 @@ None - 1
 
 Returns:
 * `string` : The Name of the binding
+___
+```
+InputService:Unbind(name)
+```
+Arguments:
+* `string` : **name** - The string name of the binding
+
+Returns:
+* `nil` : Nothing
+___
+```
+InputService:UnbindAll()
+```
+Arguments:
+* `nil` : Nothing
+
+Returns:
+* `nil` : Nothing
+___
+```
+InputService:GetEnabledType()
+```
+Arguments:
+* `nil` : Nothing
+
+Returns:
+* `string` : The string name of the type enabled, will either be:
+
+Accelerometer, Gamepad, Gyroscope, Keyboard, Touch, VR
