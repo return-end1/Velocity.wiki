@@ -24,6 +24,7 @@ Traceback: <stack trace>
 ___
 ```
 DebugService:MarkerPrint(message)
+```
 Arguments:
 * `string` : **message** - The message to include in the print.
 
@@ -35,3 +36,15 @@ This function will print:
 Count: <The count of Markers>
 Message: <message>
 ```
+___
+```
+DebugService:ResetMarkerCount()
+```
+Arguments:
+* `nil` : Nothing
+
+Returns:
+* `nil` : Nothing
+
+Information:
+This will reset the MarkerPrint count.
